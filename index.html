@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
-    <title>Городской Автобус 3D — Маршрут №42</title>
+    <title>RusBus - симулятор автобуса</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/loaders/GLTFLoader.js"></script>
@@ -307,7 +307,7 @@
                 11 остановок с голосовым информатором, реалистичная коробка передач и свободный 360° обзор.
             </p>
             <div id="map-load-status" class="text-[11px] font-semibold text-amber-300/90 mb-4">
-                Загрузка карты bus_city.glb...
+                Загрузка карты bus_map.glb...
             </div>
             <button id="btn-start" class="w-full py-3.5 rounded-2xl bg-emerald-500 hover:bg-emerald-400 active:scale-95 text-slate-950 font-black text-base shadow-lg shadow-emerald-500/30 transition-all">
                 Выехать на линию
@@ -1099,7 +1099,7 @@
         }
 
         loader.load(
-            'bus_city.glb',
+            'bus_map.glb',
             (gltf) => {
                 const cityRoot = gltf.scene;
                 scene.add(cityRoot);
